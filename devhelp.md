@@ -74,23 +74,6 @@ Analytics only fires when `JEKYLL_ENV=production`, which the deploy workflow
 sets automatically. It does **not** fire during local `jekyll serve`.
 
 
-## LinkedIn sync
-
-Posts from LinkedIn are pulled in daily by the `Sync LinkedIn Posts` GitHub Action.
-To check for new ones and tailor them by hand before that runs:
-
-    ruby scripts/linkedin_sync.rb list
-    ruby scripts/linkedin_sync.rb sync --dry-run
-    ruby scripts/linkedin_sync.rb sync
-
-To strike one from the blog for good:
-
-    ruby scripts/linkedin_sync.rb exclude <title-substring>
-
-Full details, including how editing and deleting interact with the daily Action,
-are in [README-LinkedIn.md](https://github.com/shimon/shimon.github.io/blob/master/README-LinkedIn.md).
-
-
 ## Useful links
 
 * [Jekyll Docs - Templates](https://jekyllrb.com/docs/templates/)

@@ -48,7 +48,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
-  - README-LinkedIn.md   # dev docs, not a page
   - scripts/wagon-photos # photo tooling is not part of the public site
   - tsx-wagon/photos/processing-report.json
   - tsx-wagon/thumbnails/processing-report.json
